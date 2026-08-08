@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OfferPilot company brief",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["company", "role", "generated_at", "demo_fixture", "sources", "sections"],
+  "properties": {
+    "company": {"type": "string", "minLength": 1},
+    "role": {"type": "string", "minLength": 1},
+    "generated_at": {"type": "string", "format": "date-time"},
+    "demo_fixture": {"type": "boolean"},
+    "sources": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["title", "url", "accessed_at"],
+        "properties": {
+          "title": {"type": "string", "minLength": 1},
+          "url": {"type": "string", "format": "uri", "pattern": "^https?://"},
+          "accessed_at": {"type": "string", "format": "date"}
+        }
+      }
+    },
+    "sections": {
+      "type": "array", "minItems": 3,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["name", "content", "confidence"],
+        "properties": {
+          "name": {"type": "string", "minLength": 2},
+          "content": {"type": "string", "minLength": 20},
+          "confidence": {"enum": ["low", "medium", "high"]}
+        }
+      }
+    }
+  }
+}
+

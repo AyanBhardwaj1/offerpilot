@@ -1,0 +1,1228 @@
+- id: quant-001
+  track: quant
+  topic: probability
+  difficulty: 2
+  question: Two fair coins are tossed. What is the probability of exactly one head?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: The four equally likely outcomes are HH, HT, TH, TT. Exactly one head occurs in HT or TH, so the
+    probability is 2/4=1/2.
+  tags:
+  - probability
+  - quant
+  - reasoning
+  numeric_answer: 0.5
+- id: quant-002
+  track: quant
+  topic: probability
+  difficulty: 3
+  question: A family has two children. Given that at least one is a boy, what is the probability both are boys under
+    independent equally likely sexes?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: 'Condition on the ordered outcomes BB, BG, GB; GG is excluded. Only BB has two boys, so the answer
+    is 1/3. The sampling protocol matters: this assumes only the stated event is observed.'
+  tags:
+  - probability
+  - quant
+  - reasoning
+  numeric_answer: 0.3333333333333333
+- id: quant-003
+  track: quant
+  topic: probability
+  difficulty: 3
+  question: Disease prevalence is 1%, sensitivity is 90%, and specificity is 95%. What is P(disease | positive)?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: Bayes gives 0.01·0.90 / (0.01·0.90 + 0.99·0.05) = 0.009/0.0585 = 2/13, about 15.38%.
+  tags:
+  - probability
+  - quant
+  - reasoning
+  numeric_answer: 0.15384615384615385
+- id: quant-004
+  track: quant
+  topic: probability
+  difficulty: 3
+  question: If X and Y are independent with variances 4 and 9, what is Var(2X−Y)?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: Independence makes covariance zero. Var(2X−Y)=4 Var(X)+Var(Y)=16+9=25.
+  tags:
+  - probability
+  - quant
+  - reasoning
+  numeric_answer: 25
+- id: quant-005
+  track: quant
+  topic: probability
+  difficulty: 3
+  question: For X uniformly distributed on [0,1], compute E[X] and Var(X).
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: Integrating gives E[X]=1/2 and E[X²]=1/3. Therefore Var(X)=1/3−1/4=1/12.
+  tags:
+  - probability
+  - quant
+  - reasoning
+  numeric_answer: 0.08333333333333333
+- id: quant-006
+  track: quant
+  topic: probability
+  difficulty: 4
+  question: Independent exponential clocks have rates 2 and 3. What is the probability the rate-2 clock rings first?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: The minimum clock belongs to a process in proportion to its rate, so P=2/(2+3)=2/5. Equivalently
+    integrate 2e^(−2t)e^(−3t) over t≥0.
+  tags:
+  - probability
+  - quant
+  - reasoning
+  numeric_answer: 0.4
+- id: quant-007
+  track: quant
+  topic: probability
+  difficulty: 4
+  question: Let X and Y be independent standard normals. What is the distribution of X+Y?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: Sums of independent normals are normal. Means and variances add, giving X+Y ~ Normal(0,2), with
+    standard deviation √2.
+  tags:
+  - probability
+  - quant
+  - reasoning
+- id: quant-008
+  track: quant
+  topic: probability
+  difficulty: 4
+  question: Prove that pairwise independence does not imply mutual independence with a concrete example.
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: Let U,V be independent fair bits and W=U xor V. Every pair is independent, but W is determined by
+    U and V, so P(U=0,V=0,W=0)=1/4 rather than 1/8. Thus the triple is not mutually independent.
+  tags:
+  - probability
+  - quant
+  - reasoning
+- id: quant-009
+  track: quant
+  topic: probability
+  difficulty: 4
+  question: If E[X]=3 and Var(X)=4, bound P(|X−3|≥4) without further distribution assumptions.
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: Chebyshev's inequality gives P(|X−E[X]|≥4)≤Var(X)/16=4/16=1/4. This is an upper bound and need not
+    be tight.
+  tags:
+  - probability
+  - quant
+  - reasoning
+  numeric_answer: 0.25
+- id: quant-010
+  track: quant
+  topic: probability
+  difficulty: 5
+  question: Let U and V be independent Uniform(0,1). Find P(U+V≤1).
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: The joint density is uniform on the unit square. U+V≤1 is the lower-left right triangle of area
+    1/2, so the probability is 1/2.
+  tags:
+  - probability
+  - quant
+  - reasoning
+  numeric_answer: 0.5
+- id: quant-011
+  track: quant
+  topic: combinatorics
+  difficulty: 2
+  question: How many distinct permutations does the word LEVEL have?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: There are 5 letters with L repeated twice and E repeated twice. The count is 5!/(2!2!)=30.
+  tags:
+  - combinatorics
+  - quant
+  - reasoning
+  numeric_answer: 30
+- id: quant-012
+  track: quant
+  topic: combinatorics
+  difficulty: 3
+  question: How many 5-card hands can be dealt from a 52-card deck?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: 'Order is irrelevant, so choose 5 of 52: C(52,5)=2,598,960.'
+  tags:
+  - combinatorics
+  - quant
+  - reasoning
+  numeric_answer: 2598960
+- id: quant-013
+  track: quant
+  topic: combinatorics
+  difficulty: 3
+  question: How many nonnegative integer solutions satisfy x+y+z=10?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: Stars and bars places two dividers among 12 positions, giving C(12,2)=66 solutions.
+  tags:
+  - combinatorics
+  - quant
+  - reasoning
+  numeric_answer: 66
+- id: quant-014
+  track: quant
+  topic: combinatorics
+  difficulty: 4
+  question: How many onto functions are there from a 4-element set to a 3-element set?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: 'There are 3^4 functions. Subtract functions missing at least one target: 3·2^4, then add back those
+    missing two targets: 3·1^4. The result is 81−48+3=36.'
+  tags:
+  - combinatorics
+  - quant
+  - reasoning
+  numeric_answer: 36
+- id: quant-015
+  track: quant
+  topic: combinatorics
+  difficulty: 4
+  question: In how many ways can 8 people sit around a circular table when rotations are identical?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: 'Fix one person''s position to remove rotational symmetry, then arrange the remaining seven: 7!=5,040.'
+  tags:
+  - combinatorics
+  - quant
+  - reasoning
+  numeric_answer: 5040
+- id: quant-016
+  track: quant
+  topic: combinatorics
+  difficulty: 4
+  question: How many binary strings of length 8 contain no consecutive ones?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: Let a_n=a_{n−1}+a_{n−2} by ending in 0 or 10, with a_1=2 and a_2=3. Thus a_8=55.
+  tags:
+  - combinatorics
+  - quant
+  - reasoning
+  numeric_answer: 55
+- id: quant-017
+  track: quant
+  topic: dice-coins-cards
+  difficulty: 2
+  question: What is the expected sum of two fair six-sided dice?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: Each die has mean 3.5. Linearity of expectation gives E[D1+D2]=7 without requiring enumeration.
+  tags:
+  - dice-coins-cards
+  - quant
+  - reasoning
+  numeric_answer: 7
+- id: quant-018
+  track: quant
+  topic: dice-coins-cards
+  difficulty: 3
+  question: What is the probability that two fair dice sum to 8?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: 'The favorable ordered pairs are (2,6),(3,5),(4,4),(5,3),(6,2): five of 36 equally likely outcomes,
+    so 5/36.'
+  tags:
+  - dice-coins-cards
+  - quant
+  - reasoning
+  numeric_answer: 0.1388888888888889
+- id: quant-019
+  track: quant
+  topic: dice-coins-cards
+  difficulty: 3
+  question: How many fair-coin tosses are expected until the first head?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: The waiting time is geometric with success probability 1/2, so its mean is 1/p=2 tosses. Recursively,
+    E=1+(1/2)E also gives E=2.
+  tags:
+  - dice-coins-cards
+  - quant
+  - reasoning
+  numeric_answer: 2
+- id: quant-020
+  track: quant
+  topic: dice-coins-cards
+  difficulty: 4
+  question: How many fair-coin tosses are expected until two consecutive heads?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: Let E0 be the expectation with no trailing head and E1 with one trailing head. E0=1+(E0+E1)/2 and
+    E1=1+E0/2. Solving gives E0=6.
+  tags:
+  - dice-coins-cards
+  - quant
+  - reasoning
+  numeric_answer: 6
+- id: quant-021
+  track: quant
+  topic: dice-coins-cards
+  difficulty: 4
+  question: What is the probability that a 5-card hand is a flush, excluding straight flushes?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: 'Choose a suit and five ranks, then remove the ten straight-flush rank sets per suit: 4·(C(13,5)−10)/C(52,5)=5108/2598960,
+    about 0.1965%.'
+  tags:
+  - dice-coins-cards
+  - quant
+  - reasoning
+  numeric_answer: 0.001965401545233478
+- id: quant-022
+  track: quant
+  topic: dice-coins-cards
+  difficulty: 4
+  question: A fair die is rolled until a six appears. What is the probability the number of rolls is odd?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: 'Sum geometric probabilities on odd n: (1/6)[1+(5/6)^2+(5/6)^4+…]=(1/6)/(1−25/36)=6/11.'
+  tags:
+  - dice-coins-cards
+  - quant
+  - reasoning
+  numeric_answer: 0.5454545454545454
+- id: quant-023
+  track: quant
+  topic: dice-coins-cards
+  difficulty: 4
+  question: Three cards are drawn without replacement from a standard deck. What is the probability all are aces?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: The probability is (4/52)(3/51)(2/50)=1/5525, equivalently C(4,3)/C(52,3).
+  tags:
+  - dice-coins-cards
+  - quant
+  - reasoning
+  numeric_answer: 0.00018099547511312217
+- id: quant-024
+  track: quant
+  topic: dice-coins-cards
+  difficulty: 5
+  question: Roll a fair die repeatedly. What is the expected number of rolls until every face has appeared?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: This is coupon collection with six coupons. After k faces, the chance of a new one is (6−k)/6, so
+    the mean is sum from k=0 to 5 of 6/(6−k)=6H6=14.7.
+  tags:
+  - dice-coins-cards
+  - quant
+  - reasoning
+  numeric_answer: 14.7
+- id: quant-025
+  track: quant
+  topic: expected-value
+  difficulty: 2
+  question: A game pays $10 on heads and loses $6 on tails for a fair coin. What is its expected value per play?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: EV=(1/2)·10+(1/2)·(−6)=2 dollars. A risk-neutral fair entry price is $2 before considering variance
+    or capital constraints.
+  tags:
+  - expected-value
+  - quant
+  - reasoning
+  numeric_answer: 2
+- id: quant-026
+  track: quant
+  topic: expected-value
+  difficulty: 3
+  question: You may reroll one fair six-sided die once after seeing it. What stopping rule maximizes the final face
+    and what is the expected value?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: Keep 4,5,6 and reroll 1,2,3 because a fresh roll has mean 3.5. EV=(4+5+6+3·3.5)/6=25.5/6=4.25.
+  tags:
+  - expected-value
+  - quant
+  - reasoning
+  numeric_answer: 4.25
+- id: quant-027
+  track: quant
+  topic: expected-value
+  difficulty: 3
+  question: A box contains $1, $4, and $10 tickets. You draw one uniformly. What is the fair price of the draw?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: 'For a risk-neutral player the fair price is the expectation: (1+4+10)/3=$5. The dispersion matters
+    to a risk-averse player but not to the arithmetic mean.'
+  tags:
+  - expected-value
+  - quant
+  - reasoning
+  numeric_answer: 5
+- id: quant-028
+  track: quant
+  topic: expected-value
+  difficulty: 4
+  question: A fair coin is tossed until heads. The payoff is 2^N dollars where N is the toss count. What is the
+    expected payoff?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: P(N=n)=2^(−n), so each term P(N=n)2^n equals 1. The infinite sum diverges, giving infinite mathematical
+    expectation; this is the St Petersburg paradox, and finite wealth/utility changes practical prices.
+  tags:
+  - expected-value
+  - quant
+  - reasoning
+- id: quant-029
+  track: quant
+  topic: expected-value
+  difficulty: 4
+  question: You roll two fair dice and receive the larger face. What is the expected payoff?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: P(max=k)=(k²−(k−1)²)/36=(2k−1)/36. Therefore E[max]=sum k(2k−1)/36 for k=1..6=161/36≈4.4722.
+  tags:
+  - expected-value
+  - quant
+  - reasoning
+  numeric_answer: 4.472222222222222
+- id: quant-030
+  track: quant
+  topic: expected-value
+  difficulty: 5
+  question: A card is drawn from a shuffled deck. You earn its rank value 1 through 13 and may pay $1 to redraw
+    once after seeing it. Give the optimal rule and value before the fee decision.
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: A fresh rank has mean 7. Redrawing costs 1, so redraw when current rank x<6, since the redraw net
+    value is 6; at x=6 one is indifferent. The optimal expected terminal net value is [5·6+(6+7+…+13)]/13=106/13≈8.1538.
+  tags:
+  - expected-value
+  - quant
+  - reasoning
+  numeric_answer: 8.153846153846153
+- id: quant-031
+  track: quant
+  topic: martingales-stopping
+  difficulty: 3
+  question: What is a martingale in discrete time?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: A process M_t adapted to information F_t is a martingale when it is integrable and E[M_{t+1}|F_t]=M_t.
+    It represents a fair game conditional on all current information, not a path that stays flat.
+  tags:
+  - martingales-stopping
+  - quant
+  - reasoning
+- id: quant-032
+  track: quant
+  topic: martingales-stopping
+  difficulty: 4
+  question: Why can doubling bets after losses fail despite the fair-game intuition?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: The strategy needs unbounded capital and unlimited bet size. With any finite bankroll or table limit
+    there is positive probability of a long losing run causing ruin, while optional-stopping conclusions require
+    conditions such as bounded stopping times or uniform integrability.
+  tags:
+  - martingales-stopping
+  - quant
+  - reasoning
+- id: quant-033
+  track: quant
+  topic: martingales-stopping
+  difficulty: 4
+  question: For a simple symmetric random walk starting at i between 0 and N, what is the probability of hitting
+    N before 0?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: The walk is a martingale. Stopping at either boundary and using bounded optional stopping gives
+    i=E[S_tau]=N·P(hit N), so the probability is i/N.
+  tags:
+  - martingales-stopping
+  - quant
+  - reasoning
+- id: quant-034
+  track: quant
+  topic: martingales-stopping
+  difficulty: 5
+  question: For a biased random walk with up probability p not equal to 1/2, state the probability of hitting N
+    before 0 from i.
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: Let q=1−p and r=q/p. Solving h_i=ph_{i+1}+qh_{i−1} with h_0=0,h_N=1 gives h_i=(1−r^i)/(1−r^N). It
+    tends to i/N as p approaches 1/2.
+  tags:
+  - martingales-stopping
+  - quant
+  - reasoning
+- id: quant-035
+  track: quant
+  topic: market-making
+  difficulty: 3
+  question: Make a bid and ask for the sum of two fair dice before it is rolled, and explain the spread.
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: Fair value is 7. A simple symmetric market could be 6.5 bid / 7.5 ask. The exact spread depends
+    on desired edge and adverse selection; quote size should be smaller when the counterparty may know more.
+  tags:
+  - market-making
+  - quant
+  - reasoning
+- id: quant-036
+  track: quant
+  topic: market-making
+  difficulty: 4
+  question: You quote 49/51 on a contract paying 100 if a fair coin is heads and 0 otherwise. A customer buys at
+    51. What is your expected P&L?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: You receive 51 and owe an expected 50, so expected P&L is +1. Realized P&L is −49 on heads and +51
+    on tails, showing why inventory and risk limits matter.
+  tags:
+  - market-making
+  - quant
+  - reasoning
+  numeric_answer: 1
+- id: quant-037
+  track: quant
+  topic: market-making
+  difficulty: 4
+  question: You are short 10 units of a contract with fair value 50. How should inventory affect otherwise symmetric
+    quotes?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: Skew both quotes downward to encourage customers to sell to you less and buy from you more, helping
+    reduce the short; equivalently make your ask more attractive and bid less attractive. The amount depends on
+    volatility, horizon, liquidity, and inventory limits.
+  tags:
+  - market-making
+  - quant
+  - reasoning
+- id: quant-038
+  track: quant
+  topic: market-making
+  difficulty: 4
+  question: A client always buys when your ask is below an unobserved informed value and sells when your bid is
+    above it. What risk does this create?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: 'This is adverse selection: fills contain information that your quote is stale or wrong. Widen or
+    update the spread, reduce size, infer fair value from trade direction, and cap loss; a high fill rate can be
+    bad when conditional post-trade price moves are against you.'
+  tags:
+  - market-making
+  - quant
+  - reasoning
+- id: quant-039
+  track: quant
+  topic: market-making
+  difficulty: 5
+  question: Quote a market on the product of two fair six-sided dice. Compute the fair value and name a key risk.
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: Independence gives E[D1D2]=E[D1]E[D2]=3.5²=12.25. A sample market is 11.5/13.0. The payoff is right-skewed
+    from 1 to 36, so inventory risk is not summarized by the mean alone.
+  tags:
+  - market-making
+  - quant
+  - reasoning
+  numeric_answer: 12.25
+- id: quant-040
+  track: quant
+  topic: fermi
+  difficulty: 2
+  question: Estimate the number of piano tuners in a city of one million people.
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: 'Use explicit assumptions: 2.5 people per household gives 400k households; perhaps 1 in 20 owns
+    a piano, or 20k pianos; one tuning per year; one tuner completes about 4 tunings/day·250 days=1,000/year. Estimate
+    about 20 tuners, then give a sensitivity range such as 10–40.'
+  tags:
+  - fermi
+  - quant
+  - reasoning
+- id: quant-041
+  track: quant
+  topic: fermi
+  difficulty: 3
+  question: Estimate daily cups of coffee sold in a city of two million people.
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: 'Assume 70% are adults, 60% of adults drink coffee, and one-third of their average 2 cups are purchased
+    away from home: 2m·0.7·0.6·(2/3)≈560k purchased cups/day. State that commuting and tourism can shift the estimate.'
+  tags:
+  - fermi
+  - quant
+  - reasoning
+- id: quant-042
+  track: quant
+  topic: fermi
+  difficulty: 3
+  question: Estimate the storage needed for one year of one million events per second at 200 bytes each.
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: Raw volume is 10^6·200=200 MB/s. Over 31.536 million seconds that is about 6.31×10^15 bytes, or
+    6.3 PB decimal. Replication and indexes multiply this; compression may reduce it.
+  tags:
+  - fermi
+  - quant
+  - reasoning
+  numeric_answer: 6307200000000000
+- id: quant-043
+  track: quant
+  topic: mental-math
+  difficulty: 1
+  question: Compute 17×19 mentally and explain the shortcut.
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: Use 17×(20−1)=340−17=323, or (18−1)(18+1)=18²−1=323.
+  tags:
+  - mental-math
+  - quant
+  - reasoning
+  numeric_answer: 323
+- id: quant-044
+  track: quant
+  topic: mental-math
+  difficulty: 2
+  question: Compute 1.01^10 to a useful approximation without a calculator.
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: The binomial or exponential approximation gives exp(10 ln 1.01)≈exp(0.0995)≈1.1046. A first-order
+    estimate is 1.10, with positive higher-order terms.
+  tags:
+  - mental-math
+  - quant
+  - reasoning
+  numeric_answer: 1.104622125
+- id: quant-045
+  track: quant
+  topic: mental-math
+  difficulty: 2
+  question: Compute 15% of 240 mentally and explain the decomposition.
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: Ten percent is 24 and five percent is 12, so 15% is 36.
+  tags:
+  - mental-math
+  - quant
+  - reasoning
+  numeric_answer: 36
+- id: quant-046
+  track: quant
+  topic: mental-math
+  difficulty: 3
+  question: Approximate the square root of 102.
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: 'Linearize around 100: √(100+2)≈10+2/(2·10)=10.1. The true value is about 10.0995, so the approximation
+    is accurate to four significant digits.'
+  tags:
+  - mental-math
+  - quant
+  - reasoning
+- id: quant-047
+  track: quant
+  topic: mental-math
+  difficulty: 3
+  question: Convert odds of 3 to 2 in favor into a probability.
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: Three favorable parts and two unfavorable parts make five total, so probability is 3/(3+2)=60%.
+  tags:
+  - mental-math
+  - quant
+  - reasoning
+  numeric_answer: 0.6
+- id: quant-048
+  track: quant
+  topic: statistics-stochastic
+  difficulty: 3
+  question: What is the difference between correlation and independence?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: Independence implies zero covariance when moments exist, but zero correlation only removes linear
+    association. For example X symmetric about zero and Y=X² have Cov(X,Y)=E[X³]−E[X]E[X²]=0 but are dependent.
+  tags:
+  - statistics-stochastic
+  - quant
+  - reasoning
+- id: quant-049
+  track: quant
+  topic: statistics-stochastic
+  difficulty: 4
+  question: State the central limit theorem in an interview-ready form.
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: For iid variables with finite mean μ and variance σ², the standardized sample sum (sum−nμ)/(σ√n)
+    converges in distribution to a standard normal as n grows. It is an asymptotic distributional claim, not a statement
+    that the raw data are normal.
+  tags:
+  - statistics-stochastic
+  - quant
+  - reasoning
+- id: quant-050
+  track: quant
+  topic: statistics-stochastic
+  difficulty: 4
+  question: What is the maximum-likelihood estimate of a Bernoulli success probability from n trials with k successes?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: The likelihood is p^k(1−p)^(n−k). Differentiating the log likelihood gives k/p−(n−k)/(1−p)=0, hence
+    p-hat=k/n; boundaries handle k=0 or n.
+  tags:
+  - statistics-stochastic
+  - quant
+  - reasoning
+- id: quant-051
+  track: quant
+  topic: statistics-stochastic
+  difficulty: 4
+  question: In Brownian motion, what are the mean and variance of W_t−W_s for t>s?
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: Brownian increments are independent and stationary with W_t−W_s distributed Normal(0,t−s). Thus
+    the mean is 0 and variance is t−s.
+  tags:
+  - statistics-stochastic
+  - quant
+  - reasoning
+- id: quant-052
+  track: quant
+  topic: statistics-stochastic
+  difficulty: 5
+  question: Use Itô's formula to state the differential of S_t² when dS_t=μS_t dt+σS_t dW_t.
+  hints:
+  - Define the sample space or random variable precisely.
+  - Use symmetry, conditioning, or linearity before enumerating.
+  - Sanity-check the result against bounds and a simple case.
+  rubric:
+    key_points:
+    - States assumptions and a valid probability or pricing model.
+    - Shows the calculation, not only the result.
+    - Checks the numerical or qualitative conclusion.
+    common_mistakes:
+    - Assumes independence without justification.
+    - Double-counts outcomes or confuses conditional and joint probability.
+  model_answer: For f(S)=S², f'=2S and f''=2. Itô gives d(S²)=2S dS+(dS)²=(2μ+σ²)S²dt+2σS²dW. The σ² drift term
+    is the Itô correction.
+  tags:
+  - statistics-stochastic
+  - quant
+  - reasoning

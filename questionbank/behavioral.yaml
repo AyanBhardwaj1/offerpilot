@@ -1,0 +1,800 @@
+- id: behavioral-001
+  track: behavioral
+  topic: conflict
+  difficulty: 3
+  question: Tell me about a conflict with a teammate over a technical decision.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - conflict
+  - star
+  - behavioral
+- id: behavioral-002
+  track: behavioral
+  topic: failure
+  difficulty: 3
+  question: Tell me about a project that failed or missed its goal.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - failure
+  - star
+  - behavioral
+- id: behavioral-003
+  track: behavioral
+  topic: leadership
+  difficulty: 3
+  question: Describe a time you led without formal authority.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - leadership
+  - star
+  - behavioral
+- id: behavioral-004
+  track: behavioral
+  topic: ambiguity
+  difficulty: 3
+  question: Tell me about a time you acted with incomplete requirements.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - ambiguity
+  - star
+  - behavioral
+- id: behavioral-005
+  track: behavioral
+  topic: ownership
+  difficulty: 3
+  question: Describe a problem outside your assigned scope that you chose to own.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - ownership
+  - star
+  - behavioral
+- id: behavioral-006
+  track: behavioral
+  topic: feedback
+  difficulty: 2
+  question: Tell me about difficult feedback you received and how you responded.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - feedback
+  - star
+  - behavioral
+- id: behavioral-007
+  track: behavioral
+  topic: feedback
+  difficulty: 3
+  question: Describe a time you gave constructive feedback that changed an outcome.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - feedback
+  - star
+  - behavioral
+- id: behavioral-008
+  track: behavioral
+  topic: prioritization
+  difficulty: 3
+  question: Tell me about a time competing deadlines forced you to prioritize.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - prioritization
+  - star
+  - behavioral
+- id: behavioral-009
+  track: behavioral
+  topic: customer-focus
+  difficulty: 3
+  question: Describe a decision you changed after learning more about the user.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - customer-focus
+  - star
+  - behavioral
+- id: behavioral-010
+  track: behavioral
+  topic: collaboration
+  difficulty: 2
+  question: Tell me about a successful cross-functional collaboration.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - collaboration
+  - star
+  - behavioral
+- id: behavioral-011
+  track: behavioral
+  topic: mistake
+  difficulty: 2
+  question: Describe a meaningful mistake you made and how you repaired it.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - mistake
+  - star
+  - behavioral
+- id: behavioral-012
+  track: behavioral
+  topic: learning
+  difficulty: 2
+  question: Tell me about a technical topic you had to learn quickly.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - learning
+  - star
+  - behavioral
+- id: behavioral-013
+  track: behavioral
+  topic: initiative
+  difficulty: 3
+  question: Describe an improvement you proposed and drove to completion.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - initiative
+  - star
+  - behavioral
+- id: behavioral-014
+  track: behavioral
+  topic: disagreement
+  difficulty: 4
+  question: Tell me about a time you disagreed with a manager or senior engineer.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - disagreement
+  - star
+  - behavioral
+- id: behavioral-015
+  track: behavioral
+  topic: influence
+  difficulty: 4
+  question: Describe how you persuaded a skeptical group to adopt your approach.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - influence
+  - star
+  - behavioral
+- id: behavioral-016
+  track: behavioral
+  topic: tradeoffs
+  difficulty: 3
+  question: Tell me about a time you traded scope for speed or quality.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - tradeoffs
+  - star
+  - behavioral
+- id: behavioral-017
+  track: behavioral
+  topic: incident
+  difficulty: 4
+  question: Describe your role during a production incident or urgent failure.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - incident
+  - star
+  - behavioral
+- id: behavioral-018
+  track: behavioral
+  topic: ethics
+  difficulty: 4
+  question: Tell me about a time you raised an ethical, privacy, or safety concern.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - ethics
+  - star
+  - behavioral
+- id: behavioral-019
+  track: behavioral
+  topic: inclusion
+  difficulty: 3
+  question: Describe how you made a team discussion more inclusive.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - inclusion
+  - star
+  - behavioral
+- id: behavioral-020
+  track: behavioral
+  topic: resilience
+  difficulty: 3
+  question: Tell me about a prolonged setback and how you kept progress moving.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - resilience
+  - star
+  - behavioral
+- id: behavioral-021
+  track: behavioral
+  topic: mentorship
+  difficulty: 3
+  question: Describe a time you helped someone else grow technically.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - mentorship
+  - star
+  - behavioral
+- id: behavioral-022
+  track: behavioral
+  topic: data
+  difficulty: 3
+  question: Tell me about a decision you made using imperfect data.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - data
+  - star
+  - behavioral
+- id: behavioral-023
+  track: behavioral
+  topic: communication
+  difficulty: 3
+  question: Describe explaining a complex technical idea to a nontechnical audience.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - communication
+  - star
+  - behavioral
+- id: behavioral-024
+  track: behavioral
+  topic: planning
+  difficulty: 3
+  question: Tell me about estimating a project that contained significant uncertainty.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - planning
+  - star
+  - behavioral
+- id: behavioral-025
+  track: behavioral
+  topic: quality
+  difficulty: 3
+  question: Describe a time you prevented or paid down technical debt.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - quality
+  - star
+  - behavioral
+- id: behavioral-026
+  track: behavioral
+  topic: delivery
+  difficulty: 3
+  question: Tell me about the most demanding deadline you met.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - delivery
+  - star
+  - behavioral
+- id: behavioral-027
+  track: behavioral
+  topic: adaptability
+  difficulty: 3
+  question: Describe a time the goal changed late in a project.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - adaptability
+  - star
+  - behavioral
+- id: behavioral-028
+  track: behavioral
+  topic: resourcefulness
+  difficulty: 3
+  question: Tell me about delivering value with very limited resources.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - resourcefulness
+  - star
+  - behavioral
+- id: behavioral-029
+  track: behavioral
+  topic: decision-making
+  difficulty: 4
+  question: Describe a high-impact decision where reasonable people disagreed.
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - decision-making
+  - star
+  - behavioral
+- id: behavioral-030
+  track: behavioral
+  topic: motivation
+  difficulty: 2
+  question: Why are you interested in this role, and how does it fit your direction?
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - motivation
+  - star
+  - behavioral
+- id: behavioral-031
+  track: behavioral
+  topic: strengths
+  difficulty: 2
+  question: What is a professional strength you can prove with evidence?
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - strengths
+  - star
+  - behavioral
+- id: behavioral-032
+  track: behavioral
+  topic: growth
+  difficulty: 2
+  question: What is a genuine development area, and what system are you using to improve it?
+  hints:
+  - Choose one specific, recent example with meaningful stakes.
+  - Use Situation, Task, Action, Result; spend most time on your own actions.
+  - Quantify the outcome and close with a candid lesson or changed behavior.
+  rubric:
+    key_points:
+    - Clear STAR structure with concise context.
+    - Specific first-person actions and decision rationale.
+    - Concrete outcome, reflection, and relevance to the target role.
+    common_mistakes:
+    - Uses a hypothetical or vague team-level story.
+    - Blames others, hides the tradeoff, or omits reflection.
+  model_answer: A strong answer names one real situation, the responsibility you personally held, two or three decisive
+    actions, and a measurable result. It acknowledges the hardest tradeoff without blaming anyone, explains what
+    you learned, and states the behavior or process you changed afterward. Substitute truthful evidence from your
+    own experience; never invent a story.
+  tags:
+  - growth
+  - star
+  - behavioral

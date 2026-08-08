@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.hypothesis/
+.coverage
+htmlcov/
+.env
+.env.*
+!.env.example
+data/user/
+data/demo/offerpilot.db
+out/dashboard.html
+out/funnel.md
+out/pulse.md
+.DS_Store

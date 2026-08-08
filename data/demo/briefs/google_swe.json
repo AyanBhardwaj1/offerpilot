@@ -1,0 +1,36 @@
+{
+  "company": "Google",
+  "role": "Software Engineer, University Graduate",
+  "generated_at": "2026-08-03T12:00:00Z",
+  "demo_fixture": true,
+  "sources": [
+    {
+      "title": "How we hire",
+      "url": "https://www.google.com/about/careers/applications/how-we-hire/",
+      "accessed_at": "2026-08-03"
+    },
+    {
+      "title": "Google Research publications",
+      "url": "https://research.google/pubs/",
+      "accessed_at": "2026-08-03"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Company and role",
+      "content": "Google describes a structured hiring process and publishes broad technical work across systems, machine learning, security, networking, and human-computer interaction. This fixture does not assert a specific open team assignment.",
+      "confidence": "high"
+    },
+    {
+      "name": "Interview preparation",
+      "content": "Prepare to clarify requirements, reason aloud, write correct code, test edge cases, and discuss complexity. Exact rounds and emphasis can vary by role, location, and hiring cycle, so the recruiter is the source of truth.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Questions to ask",
+      "content": "Ask how team matching works, which engineering signals matter most for this role, how new graduates receive feedback, and what the first six months of successful performance look like.",
+      "confidence": "medium"
+    }
+  ]
+}
+

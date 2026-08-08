@@ -1,0 +1,14 @@
+{
+  "track": "quant",
+  "generated_at": "2026-07-26T19:38:00Z",
+  "duration_minutes": 38,
+  "parts": [
+    {"card_id": "quant-003", "score": 4, "evidence": "Applied Bayes with the false-positive base rate correctly.", "feedback": "Keep the natural-frequency explanation."},
+    {"card_id": "quant-036", "score": 3, "evidence": "Centered near fair value but initially ignored skew.", "feedback": "Name payoff shape before choosing spread."},
+    {"card_id": "quant-044", "score": 5, "evidence": "Used difference of squares immediately and verified it.", "feedback": "Fast and well checked."}
+  ],
+  "overall_score": 4.0,
+  "strengths": ["Bayesian reasoning", "Mental arithmetic"],
+  "next_actions": ["Practice inventory-aware quote skew", "Price asymmetric payoff tails"]
+}
+

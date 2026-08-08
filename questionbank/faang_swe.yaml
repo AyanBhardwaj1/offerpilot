@@ -1,0 +1,1716 @@
+- id: swe-001
+  track: faang-swe
+  topic: arrays-two-pointers
+  difficulty: 2
+  question: Given a sorted integer array and a target, return the indices of two values whose sum is the target.
+    Exactly one pair exists.
+  hints:
+  - Start by identifying whether opposing two pointers applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Opposing two pointers
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Place pointers at both ends. If their sum is too small, increment the left pointer; if too large,
+    decrement the right pointer; otherwise return the indices. Sorted order proves that the discarded endpoint cannot
+    participate in a solution. Time O(n), space O(1).
+  tags:
+  - arrays-two-pointers
+  - interview
+  - opposing
+- id: swe-002
+  track: faang-swe
+  topic: arrays-two-pointers
+  difficulty: 3
+  question: Given an array, move all zeroes to the end while preserving the relative order of nonzero values, in
+    place.
+  hints:
+  - Start by identifying whether stable write pointer applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Stable write pointer
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Maintain write, the next slot for a nonzero. Scan read from left to right; when nums[read] is nonzero,
+    swap it with nums[write] and increment write. Every prefix before write contains the original nonzero values
+    in order. Time O(n), space O(1).
+  tags:
+  - arrays-two-pointers
+  - interview
+  - stable
+- id: swe-003
+  track: faang-swe
+  topic: arrays-two-pointers
+  difficulty: 3
+  question: Return the maximum area formed by two vertical lines whose heights are given in an array.
+  hints:
+  - Start by identifying whether greedy two pointers applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Greedy two pointers
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Start with the widest pair. Area is width times the shorter height. Move only the pointer at the
+    shorter line inward, because moving the taller one shrinks width without increasing the limiting height. Track
+    the maximum. Time O(n), space O(1).
+  tags:
+  - arrays-two-pointers
+  - greedy
+  - interview
+- id: swe-004
+  track: faang-swe
+  topic: arrays-two-pointers
+  difficulty: 3
+  question: Determine whether a string is a palindrome after ignoring non-alphanumeric characters and case.
+  hints:
+  - Start by identifying whether filtered two pointers applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Filtered two pointers
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Walk inward with two indices, skipping non-alphanumeric characters. Compare lowercase forms of the
+    remaining characters and fail on a mismatch. The indices cross only if all comparable pairs match. Time O(n),
+    space O(1) beyond normalization-free character checks.
+  tags:
+  - arrays-two-pointers
+  - filtered
+  - interview
+- id: swe-005
+  track: faang-swe
+  topic: arrays-two-pointers
+  difficulty: 4
+  question: Given an integer array, return all unique triplets that sum to zero.
+  hints:
+  - Start by identifying whether sort and sweep applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Sort and sweep
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Sort the array. For each distinct index i, run a two-sum scan on the suffix with left and right
+    pointers. Move according to the sum and skip equal values after a match, and skip duplicate i values. Sorting
+    costs O(n log n); the scan is O(n²) total, with O(1) auxiliary space excluding output.
+  tags:
+  - arrays-two-pointers
+  - interview
+  - sort
+- id: swe-006
+  track: faang-swe
+  topic: arrays-two-pointers
+  difficulty: 3
+  question: Find the length of the longest substring without repeating characters.
+  hints:
+  - Start by identifying whether sliding window applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Sliding window
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Use a sliding window and a map from character to its latest index. On character c at r, set left
+    to max(left, last[c]+1), update last[c], and maximize r-left+1. The window always contains unique characters.
+    Time O(n), space O(alphabet).
+  tags:
+  - arrays-two-pointers
+  - interview
+  - sliding
+- id: swe-007
+  track: faang-swe
+  topic: arrays-two-pointers
+  difficulty: 4
+  question: Find the smallest substring of s containing every character of t with multiplicity.
+  hints:
+  - Start by identifying whether counted sliding window applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Counted sliding window
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Count required multiplicities. Expand right, tracking how many character requirements are satisfied;
+    once all are satisfied, shrink left while updating the best interval and satisfaction count. Each endpoint moves
+    at most n times. Time O(|s|+|t|), space O(alphabet).
+  tags:
+  - arrays-two-pointers
+  - counted
+  - interview
+- id: swe-008
+  track: faang-swe
+  topic: arrays-two-pointers
+  difficulty: 3
+  question: Return an array where each position is the product of every input element except itself, without division.
+  hints:
+  - Start by identifying whether prefix and suffix accumulation applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Prefix and suffix accumulation
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Build prefix products into the output, then sweep right-to-left with a running suffix product and
+    multiply it into each slot. Zeros require no special branch. Time O(n), O(1) auxiliary space excluding output.
+  tags:
+  - arrays-two-pointers
+  - interview
+  - prefix
+- id: swe-009
+  track: faang-swe
+  topic: hashmaps
+  difficulty: 2
+  question: Given an unsorted array and a target, return indices of two values that sum to the target.
+  hints:
+  - Start by identifying whether complement hash map applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Complement hash map
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Scan once while storing value→index. Before inserting x, check whether target-x has been seen; if
+    so return that index and the current one. Checking before insertion avoids reusing the same element. Expected
+    time O(n), space O(n).
+  tags:
+  - complement
+  - hashmaps
+  - interview
+- id: swe-010
+  track: faang-swe
+  topic: hashmaps
+  difficulty: 3
+  question: Group a list of strings into anagram groups.
+  hints:
+  - Start by identifying whether canonical hash key applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Canonical hash key
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: 'Use a canonical signature as a hash key: either the sorted characters or a fixed-size letter-frequency
+    tuple. Append each word to its signature''s list. Frequency signatures give O(total characters) time for a fixed
+    alphabet and O(total characters) output storage.'
+  tags:
+  - canonical
+  - hashmaps
+  - interview
+- id: swe-011
+  track: faang-swe
+  topic: hashmaps
+  difficulty: 3
+  question: Return the length of the longest run of consecutive integers in an unsorted array in expected linear
+    time.
+  hints:
+  - Start by identifying whether set boundary detection applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Set boundary detection
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Put values in a set. Start counting only at x when x-1 is absent, then advance while x+k exists.
+    Each value participates in at most one run scan. Expected time O(n), space O(n).
+  tags:
+  - hashmaps
+  - interview
+  - set
+- id: swe-012
+  track: faang-swe
+  topic: hashmaps
+  difficulty: 3
+  question: Design a data structure supporting insert, remove, and getRandom in expected O(1) time.
+  hints:
+  - Start by identifying whether array-map coupling applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Array-map coupling
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Store values in a dynamic array and value→index map. Insert at the end. To remove, swap the target
+    with the last element, update the moved value's index, then pop and delete. getRandom chooses a uniform array
+    index. Each operation is expected O(1), space O(n).
+  tags:
+  - array-map
+  - hashmaps
+  - interview
+- id: swe-013
+  track: faang-swe
+  topic: hashmaps
+  difficulty: 4
+  question: Given an array and integer k, count subarrays whose sum equals k.
+  hints:
+  - Start by identifying whether prefix-sum frequencies applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Prefix-sum frequencies
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Maintain prefix sum p and a frequency map of earlier prefix sums. At each position, add count[p-k]
+    to the answer, then increment count[p]. Seed count[0]=1 so prefixes starting at zero are included. Time O(n),
+    space O(n).
+  tags:
+  - hashmaps
+  - interview
+  - prefix-sum
+- id: swe-014
+  track: faang-swe
+  topic: hashmaps
+  difficulty: 4
+  question: Return the k most frequent values in an integer array.
+  hints:
+  - Start by identifying whether frequency buckets applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Frequency buckets
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Count values, then place each value in a bucket indexed by its frequency. Traverse buckets from
+    n down until k values are collected. This is O(n) time and O(n) space; a size-k heap is O(n log k) and useful
+    when n-sized buckets are undesirable.
+  tags:
+  - frequency
+  - hashmaps
+  - interview
+- id: swe-015
+  track: faang-swe
+  topic: linked-lists
+  difficulty: 2
+  question: Reverse a singly linked list in place.
+  hints:
+  - Start by identifying whether pointer reversal applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Pointer reversal
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Track prev and cur. Save cur.next, point cur.next to prev, advance prev and cur, then return prev.
+    Before each iteration prev is the reversed processed prefix and cur begins the unprocessed suffix. Time O(n),
+    space O(1).
+  tags:
+  - interview
+  - linked-lists
+  - pointer
+- id: swe-016
+  track: faang-swe
+  topic: linked-lists
+  difficulty: 3
+  question: Detect whether a singly linked list has a cycle and return the cycle entry if one exists.
+  hints:
+  - Start by identifying whether floyd cycle detection applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Floyd cycle detection
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Run slow by one and fast by two. If they meet, reset one pointer to head and move both by one; their
+    next meeting is the entry because the distance arithmetic modulo the cycle aligns them. Time O(n), space O(1).
+  tags:
+  - floyd
+  - interview
+  - linked-lists
+- id: swe-017
+  track: faang-swe
+  topic: linked-lists
+  difficulty: 3
+  question: Merge two sorted linked lists without allocating new data nodes.
+  hints:
+  - Start by identifying whether sentinel merge applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Sentinel merge
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Use a dummy head and tail. Repeatedly attach the smaller current node, advance that list, then append
+    the nonempty remainder. Time O(n+m), auxiliary space O(1).
+  tags:
+  - interview
+  - linked-lists
+  - sentinel
+- id: swe-018
+  track: faang-swe
+  topic: linked-lists
+  difficulty: 4
+  question: Remove the nth node from the end of a singly linked list in one pass.
+  hints:
+  - Start by identifying whether fixed pointer gap applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Fixed pointer gap
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Add a dummy before head. Advance fast n+1 steps from dummy, then move fast and slow together until
+    fast is null. Slow.next is the target; bypass it. The dummy handles deleting the head. Time O(n), space O(1).
+  tags:
+  - fixed
+  - interview
+  - linked-lists
+- id: swe-019
+  track: faang-swe
+  topic: linked-lists
+  difficulty: 4
+  question: Deep-copy a linked list whose nodes have next and arbitrary random pointers using O(1) auxiliary space.
+  hints:
+  - Start by identifying whether interleaved cloning applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Interleaved cloning
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Interleave each clone after its original, set clone.random to original.random.next, then detach
+    alternating nodes into original and clone lists. Interleaving makes every clone addressable locally. Time O(n),
+    auxiliary space O(1).
+  tags:
+  - interleaved
+  - interview
+  - linked-lists
+- id: swe-020
+  track: faang-swe
+  topic: trees-graphs
+  difficulty: 2
+  question: Return the maximum depth of a binary tree.
+  hints:
+  - Start by identifying whether tree recursion applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Tree recursion
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: 'Recursively return 0 for null and 1+max(depth(left),depth(right)) otherwise, or perform level-order
+    BFS and count layers. Every node is visited once: time O(n), recursion space O(h).'
+  tags:
+  - interview
+  - tree
+  - trees-graphs
+- id: swe-021
+  track: faang-swe
+  topic: trees-graphs
+  difficulty: 3
+  question: Validate whether a binary tree is a binary search tree.
+  hints:
+  - Start by identifying whether range-constrained dfs applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Range-constrained DFS
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: DFS while carrying an exclusive lower and upper bound. A node must satisfy low < value < high; recurse
+    left with high=value and right with low=value. Local parent comparisons alone miss violations deeper in a subtree.
+    Time O(n), space O(h).
+  tags:
+  - interview
+  - range-constrained
+  - trees-graphs
+- id: swe-022
+  track: faang-swe
+  topic: trees-graphs
+  difficulty: 3
+  question: Return the lowest common ancestor of two nodes in a binary tree without parent pointers.
+  hints:
+  - Start by identifying whether postorder decomposition applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Postorder decomposition
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Recursively return the node when null, p, or q. If left and right recursive results are both nonnull,
+    the current node is the LCA; otherwise return the nonnull side. Time O(n), stack O(h).
+  tags:
+  - interview
+  - postorder
+  - trees-graphs
+- id: swe-023
+  track: faang-swe
+  topic: trees-graphs
+  difficulty: 3
+  question: Serialize and deserialize an arbitrary binary tree.
+  hints:
+  - Start by identifying whether preorder with null markers applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Preorder with null markers
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: 'Preorder-traverse and emit a null marker for missing children, separating tokens unambiguously.
+    To deserialize, consume tokens recursively: a null marker returns null; otherwise create a node and decode left
+    then right. Null markers make the representation unique. Both directions are O(n).'
+  tags:
+  - interview
+  - preorder
+  - trees-graphs
+- id: swe-024
+  track: faang-swe
+  topic: trees-graphs
+  difficulty: 3
+  question: Return the visible values of a binary tree level by level.
+  hints:
+  - Start by identifying whether breadth-first layers applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Breadth-first layers
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: 'Use a queue. For each level, process exactly the current queue length, append node values to that
+    level, and enqueue children. Each node enters and leaves once: time O(n), space O(width).'
+  tags:
+  - breadth-first
+  - interview
+  - trees-graphs
+- id: swe-025
+  track: faang-swe
+  topic: trees-graphs
+  difficulty: 3
+  question: Count connected components in an undirected graph with n vertices and an edge list.
+  hints:
+  - Start by identifying whether graph traversal applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Graph traversal
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Build adjacency lists, keep a visited set, and start DFS or BFS from each unvisited vertex; each
+    start increments the component count. Time O(V+E), space O(V+E). Union-find is an equivalent near-linear alternative.
+  tags:
+  - graph
+  - interview
+  - trees-graphs
+- id: swe-026
+  track: faang-swe
+  topic: trees-graphs
+  difficulty: 4
+  question: Return a valid ordering of courses given prerequisite pairs, or report that none exists.
+  hints:
+  - Start by identifying whether kahn topological sort applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Kahn topological sort
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Build edges prerequisite→course and indegrees. Queue every zero-indegree node, repeatedly emit one
+    and decrement its neighbors. A valid order exists iff all vertices are emitted; otherwise a directed cycle remains.
+    Time O(V+E), space O(V+E).
+  tags:
+  - interview
+  - kahn
+  - trees-graphs
+- id: swe-027
+  track: faang-swe
+  topic: trees-graphs
+  difficulty: 4
+  question: Find the length of the shortest path in a binary grid when moves have unit cost and eight directions
+    are allowed.
+  hints:
+  - Start by identifying whether unweighted bfs applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Unweighted BFS
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: If either endpoint is blocked, fail. BFS from the source, marking cells when enqueued and carrying
+    distance; the first arrival at the target is shortest because BFS explores nondecreasing path length. Time O(rows·cols),
+    space O(rows·cols).
+  tags:
+  - interview
+  - trees-graphs
+  - unweighted
+- id: swe-028
+  track: faang-swe
+  topic: trees-graphs
+  difficulty: 4
+  question: Clone a connected undirected graph whose nodes contain neighbor lists.
+  hints:
+  - Start by identifying whether memoized graph traversal applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Memoized graph traversal
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: DFS or BFS from the start while mapping each original node to one clone. Create a clone before exploring
+    neighbors, then append mapped neighbor clones. The map handles cycles and shared neighbors. Time O(V+E), space
+    O(V).
+  tags:
+  - interview
+  - memoized
+  - trees-graphs
+- id: swe-029
+  track: faang-swe
+  topic: trees-graphs
+  difficulty: 5
+  question: Compute shortest distances from a source in a directed graph with nonnegative weighted edges.
+  hints:
+  - Start by identifying whether heap-based dijkstra applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Heap-based Dijkstra
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Use Dijkstra's algorithm with a min-heap of (distance,node). Pop the smallest candidate, skip stale
+    entries, and relax outgoing edges. Nonnegative weights make a finalized minimum safe. Time O((V+E) log V) with
+    adjacency lists and a binary heap.
+  tags:
+  - heap-based
+  - interview
+  - trees-graphs
+- id: swe-030
+  track: faang-swe
+  topic: heaps
+  difficulty: 3
+  question: Find the kth largest element of an unsorted array.
+  hints:
+  - Start by identifying whether bounded min-heap applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Bounded min-heap
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Maintain a min-heap of size at most k; push each value and pop when size exceeds k. The heap then
+    contains the k largest values and its root is the kth largest. Time O(n log k), space O(k).
+  tags:
+  - bounded
+  - heaps
+  - interview
+- id: swe-031
+  track: faang-swe
+  topic: heaps
+  difficulty: 4
+  question: Merge k sorted linked lists.
+  hints:
+  - Start by identifying whether k-way heap merge applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - K-way heap merge
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Put each nonempty head in a min-heap keyed by value plus a tie-breaker. Repeatedly pop the smallest
+    node, append it, and push its successor. For N total nodes, time O(N log k), heap space O(k).
+  tags:
+  - heaps
+  - interview
+  - k-way
+- id: swe-032
+  track: faang-swe
+  topic: heaps
+  difficulty: 4
+  question: Design a running median structure supporting add and median queries.
+  hints:
+  - Start by identifying whether balanced dual heaps applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Balanced dual heaps
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Keep a max-heap for the lower half and min-heap for the upper half. Insert by value, then rebalance
+    so sizes differ by at most one and all lower values are no greater than upper values. Median is one root or
+    the average of two. Add O(log n), query O(1).
+  tags:
+  - balanced
+  - heaps
+  - interview
+- id: swe-033
+  track: faang-swe
+  topic: heaps
+  difficulty: 4
+  question: Given meeting intervals, find the minimum number of rooms required.
+  hints:
+  - Start by identifying whether active-end heap applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Active-end heap
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Sort by start time and maintain a min-heap of current end times. Before each meeting, remove every
+    end time no later than its start, then add its end; the maximum heap size is the room count. Time O(n log n),
+    space O(n).
+  tags:
+  - active-end
+  - heaps
+  - interview
+- id: swe-034
+  track: faang-swe
+  topic: heaps
+  difficulty: 5
+  question: Schedule tasks with cooldown n to minimize total execution intervals.
+  hints:
+  - Start by identifying whether greedy cooldown scheduling applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Greedy cooldown scheduling
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Count frequencies. A max-heap chooses the most frequent available task; a queue holds used tasks
+    with their release time. Advance time, release eligible tasks, and execute or idle. The simulation is O(T log
+    U); the closed form is max(total,(maxFreq-1)(n+1)+numberOfMaxFreqTasks).
+  tags:
+  - greedy
+  - heaps
+  - interview
+- id: swe-035
+  track: faang-swe
+  topic: binary-search
+  difficulty: 2
+  question: Find a target in a sorted array and return its index or -1.
+  hints:
+  - Start by identifying whether binary-search invariant applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Binary-search invariant
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Maintain an inclusive [lo,hi] interval. Compare target with mid=lo+(hi-lo)//2 and discard the half
+    that cannot contain it. The interval strictly shrinks. Time O(log n), space O(1).
+  tags:
+  - binary-search
+  - interview
+- id: swe-036
+  track: faang-swe
+  topic: binary-search
+  difficulty: 3
+  question: Find the minimum value in a rotated strictly increasing array.
+  hints:
+  - Start by identifying whether boundary binary search applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Boundary binary search
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Compare nums[mid] with nums[hi]. If mid is greater, the minimum is strictly right of mid; otherwise
+    it is at mid or left. Continue while lo<hi and return nums[lo]. Time O(log n), space O(1).
+  tags:
+  - binary-search
+  - boundary
+  - interview
+- id: swe-037
+  track: faang-swe
+  topic: binary-search
+  difficulty: 4
+  question: Find a target in a rotated sorted array with distinct values.
+  hints:
+  - Start by identifying whether sorted-half detection applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Sorted-half detection
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: 'At each step one half is sorted. Determine which half, test whether target lies within its bounds,
+    and keep that half or the other accordingly. The search interval halves each iteration: O(log n) time, O(1)
+    space.'
+  tags:
+  - binary-search
+  - interview
+  - sorted-half
+- id: swe-038
+  track: faang-swe
+  topic: binary-search
+  difficulty: 4
+  question: Given pile sizes and h hours, find the minimum integer eating speed that finishes all piles.
+  hints:
+  - Start by identifying whether binary search on answer applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Binary search on answer
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: 'Binary-search speed k from 1 through max pile. Feasibility is sum(ceil(pile/k))<=h and is monotone:
+    every faster speed also works. Keep the lowest feasible speed. Time O(n log maxPile), space O(1).'
+  tags:
+  - binary
+  - binary-search
+  - interview
+- id: swe-039
+  track: faang-swe
+  topic: binary-search
+  difficulty: 4
+  question: Find the median of two sorted arrays in O(log min(m,n)) time.
+  hints:
+  - Start by identifying whether partition binary search applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Partition binary search
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Binary-search a partition index in the smaller array and derive the other so left partitions contain
+    half the elements. Adjust until max(left values)<=min(right values). The median is the center value or average
+    of the two boundary values. Time O(log min(m,n)), space O(1).
+  tags:
+  - binary-search
+  - interview
+  - partition
+- id: swe-040
+  track: faang-swe
+  topic: dynamic-programming
+  difficulty: 2
+  question: Count distinct ways to climb n stairs taking one or two steps.
+  hints:
+  - Start by identifying whether one-dimensional recurrence applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - One-dimensional recurrence
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Let dp[i]=dp[i-1]+dp[i-2], with dp[0]=1 and dp[1]=1. Keep only the previous two values. Time O(n),
+    space O(1).
+  tags:
+  - dynamic-programming
+  - interview
+  - one-dimensional
+- id: swe-041
+  track: faang-swe
+  topic: dynamic-programming
+  difficulty: 3
+  question: Find the maximum sum of nonadjacent values in an array of nonnegative house values.
+  hints:
+  - Start by identifying whether take-or-skip dp applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Take-or-skip DP
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: At each value x, newBest=max(previousBest, bestTwoBack+x). Roll the two states forward. This considers
+    skipping or taking each house and never takes adjacent houses. Time O(n), space O(1).
+  tags:
+  - dynamic-programming
+  - interview
+  - take-or-skip
+- id: swe-042
+  track: faang-swe
+  topic: dynamic-programming
+  difficulty: 3
+  question: Given coin denominations and an amount, find the minimum number of coins or report impossibility.
+  hints:
+  - Start by identifying whether bottom-up unbounded dp applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Bottom-up unbounded DP
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Initialize dp[0]=0 and other amounts to infinity. For each amount a, try each coin c<=a and set
+    dp[a]=min(dp[a],dp[a-c]+1). Return failure if target remains infinity. Time O(amount·coins), space O(amount).
+  tags:
+  - bottom-up
+  - dynamic-programming
+  - interview
+- id: swe-043
+  track: faang-swe
+  topic: dynamic-programming
+  difficulty: 3
+  question: Find the length of the longest increasing subsequence in O(n log n) time.
+  hints:
+  - Start by identifying whether patience-sorting tails applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Patience-sorting tails
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Maintain tails[k], the smallest possible ending value of an increasing subsequence of length k+1.
+    For each x, binary-search the first tail >=x and replace it, or append. The number of tails is the LIS length.
+    Time O(n log n), space O(n).
+  tags:
+  - dynamic-programming
+  - interview
+  - patience-sorting
+- id: swe-044
+  track: faang-swe
+  topic: dynamic-programming
+  difficulty: 4
+  question: Compute the edit distance between two strings with insert, delete, and replace cost one.
+  hints:
+  - Start by identifying whether two-dimensional prefix dp applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Two-dimensional prefix DP
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Let dp[i][j] be the distance between the first i and j characters. Matching endings copy dp[i-1][j-1];
+    otherwise take 1+min(delete,insert,replace). Initialize empty-prefix rows and columns. Time O(mn), space O(mn),
+    reducible to O(min(m,n)).
+  tags:
+  - dynamic-programming
+  - interview
+  - two-dimensional
+- id: swe-045
+  track: faang-swe
+  topic: dynamic-programming
+  difficulty: 4
+  question: Determine whether an array of positive integers can be partitioned into equal-sum subsets.
+  hints:
+  - Start by identifying whether zero-one knapsack applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Zero-one knapsack
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: If total is odd, fail. Target half the sum and maintain reachable sums, iterating each number backward
+    so it is used once. Return reachable[target]. Time O(n·target), space O(target).
+  tags:
+  - dynamic-programming
+  - interview
+  - zero-one
+- id: swe-046
+  track: faang-swe
+  topic: dynamic-programming
+  difficulty: 4
+  question: Find the maximum product of a contiguous subarray.
+  hints:
+  - Start by identifying whether dual-state dp applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Dual-state DP
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Track both maximum and minimum products ending at each position because a negative value swaps their
+    roles. For x, compute newMax=max(x,x·oldMax,x·oldMin) and similarly newMin; maximize the global result. Time
+    O(n), space O(1).
+  tags:
+  - dual-state
+  - dynamic-programming
+  - interview
+- id: swe-047
+  track: faang-swe
+  topic: dynamic-programming
+  difficulty: 4
+  question: Count unique paths through a grid containing blocked cells, moving only right or down.
+  hints:
+  - Start by identifying whether grid path dp applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Grid path DP
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Set dp[0]=1 if the start is open. Scan row-major; for a blocked cell set dp[col]=0, otherwise add
+    dp[col-1] to the paths already arriving from above. Time O(rows·cols), space O(cols).
+  tags:
+  - dynamic-programming
+  - grid
+  - interview
+- id: swe-048
+  track: faang-swe
+  topic: dynamic-programming
+  difficulty: 5
+  question: Given two strings, find the length of their longest common subsequence.
+  hints:
+  - Start by identifying whether sequence alignment dp applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Sequence alignment DP
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Let dp[i][j] describe suffixes. If characters match, use 1+dp[i+1][j+1]; otherwise max(dp[i+1][j],dp[i][j+1]).
+    Fill backward. Time O(mn), space O(mn), reducible to one row.
+  tags:
+  - dynamic-programming
+  - interview
+  - sequence
+- id: swe-049
+  track: faang-swe
+  topic: dynamic-programming
+  difficulty: 5
+  question: Given balloon values, choose a bursting order maximizing collected coins where neighbors multiply the
+    burst value.
+  hints:
+  - Start by identifying whether last-choice interval dp applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Last-choice interval DP
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: 'Add sentinel 1s. Use interval DP where dp[l][r] is the best for open interval (l,r), and choose
+    k as the last balloon burst there: dp[l][k]+v[l]v[k]v[r]+dp[k][r]. Grow interval length. Time O(n³), space O(n²).'
+  tags:
+  - dynamic-programming
+  - interview
+  - last-choice
+- id: swe-050
+  track: faang-swe
+  topic: intervals
+  difficulty: 3
+  question: Merge every overlapping interval.
+  hints:
+  - Start by identifying whether sorted interval sweep applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Sorted interval sweep
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Sort intervals by start. Append an interval when it starts after the last merged end; otherwise
+    extend the last end to the maximum. Sorting dominates at O(n log n); the scan is O(n), and output space is O(n).
+  tags:
+  - intervals
+  - interview
+  - sorted
+- id: swe-051
+  track: faang-swe
+  topic: intervals
+  difficulty: 3
+  question: Insert one interval into a sorted, nonoverlapping interval list and merge if needed.
+  hints:
+  - Start by identifying whether three-phase interval scan applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Three-phase interval scan
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Append intervals ending before the new start, merge every interval whose start is no greater than
+    the evolving new end, append the merged interval, then append the remainder. Time O(n), output space O(n).
+  tags:
+  - intervals
+  - interview
+  - three-phase
+- id: swe-052
+  track: faang-swe
+  topic: intervals
+  difficulty: 3
+  question: Determine whether one person can attend every meeting interval.
+  hints:
+  - Start by identifying whether adjacent overlap check applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Adjacent overlap check
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Sort by start and check adjacent pairs. If any current start is earlier than the previous end, meetings
+    overlap; otherwise all are attendable. Time O(n log n), space depends on sorting.
+  tags:
+  - adjacent
+  - intervals
+  - interview
+- id: swe-053
+  track: faang-swe
+  topic: intervals
+  difficulty: 4
+  question: Find the minimum number of intervals to remove so the remainder do not overlap.
+  hints:
+  - Start by identifying whether earliest-finish greedy applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Earliest-finish greedy
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Sort by end time and greedily keep each interval whose start is at least the last kept end. Earliest
+    finishing leaves maximal room for future intervals. Removed count is n-kept. Time O(n log n), space O(1) aside
+    from sorting.
+  tags:
+  - earliest-finish
+  - intervals
+  - interview
+- id: swe-054
+  track: faang-swe
+  topic: intervals
+  difficulty: 4
+  question: Given employee schedules as sorted disjoint busy intervals, return finite common free intervals.
+  hints:
+  - Start by identifying whether flattened interval merge applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Flattened interval merge
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Flatten all busy intervals, sort by start, and merge. Whenever the next start exceeds the current
+    merged end, that gap is common free time. Exclude unbounded time before the first and after the last. Time O(N
+    log N), space O(N).
+  tags:
+  - flattened
+  - intervals
+  - interview
+- id: swe-055
+  track: faang-swe
+  topic: tries
+  difficulty: 3
+  question: Implement insert, exact search, and prefix search for lowercase words.
+  hints:
+  - Start by identifying whether prefix tree applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Prefix tree
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Each trie node maps characters to children and stores an end-of-word flag. Insert follows or creates
+    edges; search follows all edges and checks the flag; prefix search only requires the path. Each operation is
+    O(length), with space proportional to inserted characters.
+  tags:
+  - interview
+  - prefix
+  - tries
+- id: swe-056
+  track: faang-swe
+  topic: tries
+  difficulty: 4
+  question: Support adding words and searching patterns where a dot matches any one letter.
+  hints:
+  - Start by identifying whether trie backtracking applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Trie backtracking
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Store words in a trie. During search, a normal character follows one child; a dot recursively tries
+    every child. Success requires consuming the pattern at an end-marked node. Worst case is exponential in dots
+    but pruned by trie depth.
+  tags:
+  - interview
+  - trie
+  - tries
+- id: swe-057
+  track: faang-swe
+  topic: tries
+  difficulty: 5
+  question: Find all dictionary words present in a character board using adjacent cells without reusing a cell.
+  hints:
+  - Start by identifying whether trie-pruned board dfs applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Trie-pruned board DFS
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Build a trie from the dictionary and DFS from each cell while following trie edges. Mark a cell
+    during the path and restore it afterward; emit and clear terminal words to deduplicate. Trie prefix pruning
+    avoids impossible paths. Worst-case exponential, but strongly pruned; space is trie plus path.
+  tags:
+  - interview
+  - trie-pruned
+  - tries
+- id: swe-058
+  track: faang-swe
+  topic: union-find
+  difficulty: 3
+  question: Process undirected edges and return the first edge that creates a cycle.
+  hints:
+  - Start by identifying whether disjoint-set cycle detection applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Disjoint-set cycle detection
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Initialize each vertex as its own parent. For edge (u,v), if find(u)==find(v), it is redundant;
+    otherwise union their roots. Path compression and union by size make total time O(E α(V)), space O(V).
+  tags:
+  - disjoint-set
+  - interview
+  - union-find
+- id: swe-059
+  track: faang-swe
+  topic: union-find
+  difficulty: 4
+  question: Given accounts containing a name and emails, merge accounts sharing any email.
+  hints:
+  - Start by identifying whether disjoint-set grouping applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Disjoint-set grouping
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Assign each email or account an id, union accounts that share an email, then group emails by representative
+    and sort each group. Connectivity is transitive, which union-find captures. Time is near-linear plus sorting;
+    space O(total emails).
+  tags:
+  - disjoint-set
+  - interview
+  - union-find
+- id: swe-060
+  track: faang-swe
+  topic: union-find
+  difficulty: 4
+  question: As land cells are added to an initially water grid, report island count after each addition.
+  hints:
+  - Start by identifying whether incremental disjoint sets applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Incremental disjoint sets
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Maintain a parent only for active land and a running count. Adding new land increments count; union
+    it with each active neighbor, decrementing count for every successful merge. Each operation is amortized O(α(mn));
+    space O(number of land cells).
+  tags:
+  - incremental
+  - interview
+  - union-find
+- id: swe-061
+  track: faang-swe
+  topic: backtracking
+  difficulty: 3
+  question: Return every subset of a list of distinct values.
+  hints:
+  - Start by identifying whether decision-tree backtracking applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Decision-tree backtracking
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: At index i, recursively choose to include or exclude nums[i], or append the current path at every
+    DFS node and extend with later values. There are 2^n outputs, so time and output space are O(n·2^n); recursion
+    depth O(n).
+  tags:
+  - backtracking
+  - decision-tree
+  - interview
+- id: swe-062
+  track: faang-swe
+  topic: backtracking
+  difficulty: 4
+  question: Return all unique combinations of candidate values that sum to a target when each value may be reused.
+  hints:
+  - Start by identifying whether constrained backtracking applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Constrained backtracking
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Sort candidates and DFS with a start index, remaining target, and path. Recurse using the same index
+    to reuse a value; stop when a value exceeds the remainder. Advance indices to avoid order permutations. Complexity
+    is output-sensitive and exponential.
+  tags:
+  - backtracking
+  - constrained
+  - interview
+- id: swe-063
+  track: faang-swe
+  topic: system-design
+  difficulty: 4
+  question: Design a URL shortening service that redirects short keys to long URLs at high read volume.
+  hints:
+  - Start by identifying whether requirements-to-bottlenecks design applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Requirements-to-bottlenecks design
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Clarify custom aliases, expiration, and availability; estimate write/read QPS and storage. Use an
+    API service, unique ID generator plus Base62 keys, a durable key-value store, and cache hot mappings. Partition
+    by key, replicate across zones, guard abusive creation, and monitor collision, cache hit, and redirect latency.
+    Discuss cache misses and regional failover.
+  tags:
+  - interview
+  - requirements-to-bottlenecks
+  - system-design
+- id: swe-064
+  track: faang-swe
+  topic: system-design
+  difficulty: 4
+  question: Design a distributed API rate limiter supporting per-user and per-route quotas.
+  hints:
+  - Start by identifying whether requirements-to-bottlenecks design applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Requirements-to-bottlenecks design
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Define fixed versus sliding semantics and failure policy. A token bucket supports bursts; store
+    counters or buckets in Redis with an atomic script and TTL, shard by identity, and keep a local emergency limiter.
+    Address clock skew, hot keys, multi-region consistency, configuration rollout, and metrics for allowed, blocked,
+    and backend failures.
+  tags:
+  - interview
+  - requirements-to-bottlenecks
+  - system-design
+- id: swe-065
+  track: faang-swe
+  topic: system-design
+  difficulty: 5
+  question: Design a social news feed for hundreds of millions of users.
+  hints:
+  - Start by identifying whether requirements-to-bottlenecks design applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Requirements-to-bottlenecks design
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Separate post ingestion, social graph, fanout, feed storage, ranking, and read APIs. Estimate follows,
+    posts, and read amplification. Use fanout-on-write for ordinary users and fanout-on-read for celebrities, merge
+    candidates, rank, cache first pages, and use cursors. Cover deletion/privacy propagation, hot celebrities, backpressure,
+    and eventual consistency.
+  tags:
+  - interview
+  - requirements-to-bottlenecks
+  - system-design
+- id: swe-066
+  track: faang-swe
+  topic: system-design
+  difficulty: 4
+  question: Design a cloud file storage and synchronization product.
+  hints:
+  - Start by identifying whether requirements-to-bottlenecks design applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Requirements-to-bottlenecks design
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Define file sizes, versioning, sharing, and conflict behavior. Store metadata in a transactional
+    database and immutable chunked blobs in object storage; upload chunks directly with signed URLs, deduplicate
+    by content hash, and publish change logs to sync clients. Address resumable uploads, encryption, ACLs, concurrent
+    edits, garbage collection, and regional durability.
+  tags:
+  - interview
+  - requirements-to-bottlenecks
+  - system-design
+- id: swe-067
+  track: faang-swe
+  topic: system-design
+  difficulty: 4
+  question: Design a web crawler that continuously indexes a large public web corpus.
+  hints:
+  - Start by identifying whether requirements-to-bottlenecks design applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Requirements-to-bottlenecks design
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Use a durable URL frontier partitioned by host, robots and politeness checks, distributed fetchers,
+    content parsing, deduplication by canonical URL and content hash, and an index pipeline. Prioritize freshness
+    and importance. Handle traps, retries, DNS pressure, per-host rate limits, duplicate pages, and observability
+    for frontier lag and fetch quality.
+  tags:
+  - interview
+  - requirements-to-bottlenecks
+  - system-design
+- id: swe-068
+  track: faang-swe
+  topic: system-design
+  difficulty: 5
+  question: Design a globally available chat system with one-to-one and group messaging.
+  hints:
+  - Start by identifying whether requirements-to-bottlenecks design applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Requirements-to-bottlenecks design
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Define delivery, ordering, read receipts, and offline guarantees. Maintain persistent client connections
+    at gateways, route through a message service, assign conversation sequence numbers, store messages durably,
+    and fan out via queues and push notifications. Discuss per-conversation ordering, idempotent client IDs, multi-device
+    sync, large groups, encryption boundaries, and regional failover.
+  tags:
+  - interview
+  - requirements-to-bottlenecks
+  - system-design
+- id: swe-069
+  track: faang-swe
+  topic: system-design
+  difficulty: 5
+  question: Design a video streaming platform for upload, transcoding, discovery, and playback.
+  hints:
+  - Start by identifying whether requirements-to-bottlenecks design applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Requirements-to-bottlenecks design
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Separate resumable upload, durable originals, an event-driven transcoding pipeline, metadata, recommendations/search,
+    and CDN delivery of segmented adaptive-bitrate encodings. Estimate storage and egress. Address popular-video
+    cache fill, copyright/security, failed transcodes, multi-region origins, and metrics for startup delay and rebuffering.
+  tags:
+  - interview
+  - requirements-to-bottlenecks
+  - system-design
+- id: swe-070
+  track: faang-swe
+  topic: system-design
+  difficulty: 4
+  question: Design a durable notification system for email, SMS, mobile push, and in-app delivery.
+  hints:
+  - Start by identifying whether requirements-to-bottlenecks design applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Requirements-to-bottlenecks design
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Accept typed notification requests with idempotency keys, apply preferences and templates, enqueue
+    per-channel jobs, and use channel workers with provider adapters. Persist status and retries with exponential
+    backoff and dead-letter queues. Cover rate limits, priority, quiet hours, duplicate suppression, provider failover,
+    auditability, and delivery metrics.
+  tags:
+  - interview
+  - requirements-to-bottlenecks
+  - system-design
+- id: swe-071
+  track: faang-swe
+  topic: system-design
+  difficulty: 5
+  question: Design a location-based ride matching service.
+  hints:
+  - Start by identifying whether requirements-to-bottlenecks design applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Requirements-to-bottlenecks design
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Define match latency, cancellation, and location precision. Stream driver updates into a geospatial
+    index, query nearby available drivers, score candidates, and reserve a driver atomically before dispatch. Persist
+    trip state with a validated state machine. Address stale locations, hot downtown cells, surge inputs, retries,
+    safety/privacy, and regional isolation.
+  tags:
+  - interview
+  - requirements-to-bottlenecks
+  - system-design
+- id: swe-072
+  track: faang-swe
+  topic: system-design
+  difficulty: 5
+  question: Design a metrics monitoring and alerting platform for millions of time series.
+  hints:
+  - Start by identifying whether requirements-to-bottlenecks design applies.
+  - State the invariant before writing code.
+  - Check empty, singleton, duplicate, and boundary inputs.
+  rubric:
+    key_points:
+    - Requirements-to-bottlenecks design
+    - Explains correctness with an invariant or decomposition.
+    - States time and space complexity.
+    common_mistakes:
+    - Jumps to code without clarifying input contracts.
+    - Misses a boundary case or gives the wrong complexity.
+  model_answer: Ingest batched samples through stateless gateways, partition by metric and time, write to a compressed
+    time-series store, and maintain recent caches and rollups. A query service fans out over shards; an alert evaluator
+    reads windows on schedule. Cover cardinality limits, late data, retention tiers, downsampling, noisy-neighbor
+    isolation, and ingestion/query lag telemetry.
+  tags:
+  - interview
+  - requirements-to-bottlenecks
+  - system-design

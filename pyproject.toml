@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "offerpilot"
+version = "1.0.0"
+description = "A deterministic, local-first job-hunt operations core for OpenClaw"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "PyYAML",
+  "jsonschema",
+  "Jinja2",
+  "pytest",
+  "hypothesis",
+]
+
+[tool.setuptools.packages.find]
+include = ["offerpilot*"]
+
+[tool.setuptools.package-data]
+"offerpilot.report" = ["templates/*.j2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+

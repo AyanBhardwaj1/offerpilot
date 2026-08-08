@@ -1,0 +1,14 @@
+{
+  "track": "faang-swe",
+  "generated_at": "2026-07-12T19:40:00Z",
+  "duration_minutes": 42,
+  "parts": [
+    {"card_id": "swe-005", "score": 3, "evidence": "Found sorting and two pointers after one hint.", "feedback": "State duplicate handling before coding."},
+    {"card_id": "swe-027", "score": 4, "evidence": "Derived Kahn's algorithm and detected the cycle condition.", "feedback": "Complexity and invariant were clear."},
+    {"card_id": "behavioral-001", "score": 3, "evidence": "Used a specific conflict but the outcome lacked a metric.", "feedback": "Quantify impact and sharpen reflection."}
+  ],
+  "overall_score": 3.3,
+  "strengths": ["Graph reasoning", "Calm clarification"],
+  "next_actions": ["Drill duplicate elimination", "Add measurable behavioral outcomes"]
+}
+

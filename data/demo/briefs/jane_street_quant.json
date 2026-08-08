@@ -1,0 +1,36 @@
+{
+  "company": "Jane Street",
+  "role": "Quantitative Trader Intern",
+  "generated_at": "2026-08-03T12:05:00Z",
+  "demo_fixture": true,
+  "sources": [
+    {
+      "title": "Jane Street interview process",
+      "url": "https://www.janestreet.com/join-jane-street/interviewing/",
+      "accessed_at": "2026-08-03"
+    },
+    {
+      "title": "Probability and Markets guide",
+      "url": "https://www.janestreet.com/static/pdfs/trading-interview.pdf",
+      "accessed_at": "2026-08-03"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Firm and role",
+      "content": "Jane Street publicly emphasizes collaborative problem solving and provides a Probability and Markets guide for trading candidates. The role calls for quantitative reasoning and clear communication rather than prior finance knowledge alone.",
+      "confidence": "high"
+    },
+    {
+      "name": "Interview preparation",
+      "content": "Practice conditional probability, expectation, games, mental arithmetic, and explaining assumptions while updating a price as information arrives. The exact sequence varies, so current recruiter guidance should override this fixture.",
+      "confidence": "high"
+    },
+    {
+      "name": "Questions to ask",
+      "content": "Ask how interns receive feedback, how traders and engineers collaborate, what makes a strong market-making explanation, and how teams distinguish a calculation error from weak decision process.",
+      "confidence": "medium"
+    }
+  ]
+}
+
